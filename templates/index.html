@@ -1,0 +1,12 @@
+<!doctype html>
+<title>Chasseur d'objet - Home</title>
+<h1>Chasseurs</h1>
+<form action="/create_hunter" method="post">
+  <input name="name" placeholder="Nom du chasseur"/>
+  <button type="submit">Créer chasseur</button>
+</form>
+<ul>
+{% for h in hunters %}
+  <li><a href="/hunter/{{h.id}}">{{h.name}} (id={{h.id}})</a> — lien d'exemple: <a href="/out/{{h.id}}?target=https://example.com">/out/{{h.id}}?target=https://example.com</a></li>
+{% endfor %}
+</ul>

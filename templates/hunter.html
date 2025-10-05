@@ -1,0 +1,17 @@
+<!doctype html>
+<title>Chasseur {{hunter.name}}</title>
+<h1>Chasseur: {{hunter.name}} (id={{hunter.id}})</h1>
+<p>Commission: {{hunter.commission_rate}}</p>
+<h2>Visites récentes</h2>
+<ul>
+{% for v in visits %}
+  <li>{{v.timestamp}} - {{v.target_url}} - IP: {{v.visitor_ip}}</li>
+{% endfor %}
+</ul>
+<h2>Ventes récentes</h2>
+<ul>
+{% for s in sales %}
+  <li>{{s.timestamp}} - order {{s.order_id}} - amount {{s.amount}} {{s.currency}} - commission {{s.commission}}</li>
+{% endfor %}
+</ul>
+<a href="/">Retour</a>

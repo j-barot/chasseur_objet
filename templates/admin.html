@@ -1,0 +1,12 @@
+<!doctype html>
+<title>Admin Stats</title>
+<h1>Stats</h1>
+<table border="1" cellpadding="5">
+<tr><th>Hunter ID</th><th>Name</th><th>Visits</th><th>Sales</th><th>Total Sales</th><th>Total Commission</th></tr>
+{% for s in stats %}
+<tr>
+<td>{{s.hunter_id}}</td><td>{{s.name}}</td><td>{{s.visits}}</td><td>{{s.sales}}</td><td>{{s.total_sales}}</td><td>{{s.total_commission}}</td>
+</tr>
+{% endfor %}
+</table>
+<a href="/">Home</a>
